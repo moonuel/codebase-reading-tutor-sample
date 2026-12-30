@@ -1,5 +1,5 @@
 {
-  "name": "codebase-gym-sample",
+  "name": "codebase-reading-tutor-sample",
   "version": "1.0.0",
   "private": true,
   "description": "Tiny TS/React app with one request chain: profile form -> API client -> Express route -> service -> persistence",

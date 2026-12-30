@@ -1,4 +1,4 @@
-# codebase-gym-sample
+# codebase-reading-tutor-sample
 
 Minimal TS/React repository with a single feature chain used to verify codebase-reading trajectories.
 
